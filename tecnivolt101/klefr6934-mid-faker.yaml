@@ -12,6 +12,8 @@
 #   ESP32 GND          ->  GND (XY-485 module)
 #   XY-485  A+         ->  CN20 pin 6 (Technivolt)
 #   XY-485  B-         ->  CN20 pin 5 (Technivolt)
+#   +5V  power         ->  CN20 pin 8 (Technivolt)
+#   GND  ground        ->  CN20 pin 7 (Technivolt)
 #
 # Technivolt DIP switch settings:
 #   DIP 4=OFF, DIP 5=OFF, DIP 6=ON  -> 16A house limit
