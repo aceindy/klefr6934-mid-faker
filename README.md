@@ -7,3 +7,4 @@ The Technivolt101 version is manipulating the energy data to take solar-producti
 <img width="1627" height="354" alt="image" src="https://github.com/user-attachments/assets/01d95ec6-6de0-4176-b473-daab01ce6a26" />
 
 PS: Based on https://github.com/keerekeerweere/ESPhome-simulate-eastron-SDM630-DSMR , big thanks!
+<img width="551" height="326" alt="image" src="https://github.com/user-attachments/assets/3ac372cf-9be3-4ac6-908f-9f869e21c403" />
