@@ -8,3 +8,12 @@ The Technivolt101 version is manipulating the energy data to take solar-producti
 
 PS: Based on https://github.com/keerekeerweere/ESPhome-simulate-eastron-SDM630-DSMR , big thanks!
 <img width="551" height="326" alt="image" src="https://github.com/user-attachments/assets/3ac372cf-9be3-4ac6-908f-9f869e21c403" />
+# Wiring:
+#   ESP32 GPIO16 (RX)  ->  RXD (XY-485 module)
+#   ESP32 GPIO17 (TX)  ->  TXD (XY-485 module)
+#   ESP32 3.3V         ->  VCC (XY-485 module)
+#   ESP32 GND          ->  GND (XY-485 module)
+#   XY-485  A+         ->  CN20 pin 6 (Technivolt)
+#   XY-485  B-         ->  CN20 pin 5 (Technivolt)
+#   +5V  power         ->  CN20 pin 8 (Technivolt)
+#   GND  ground        ->  CN20 pin 7 (Technivolt)
